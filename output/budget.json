@@ -9,8 +9,8 @@
     "standard": "2.50 < completion_per_mtok_usd <= 5.00",
     "premium": "completion_per_mtok_usd > 5.00"
   },
-  "count": 19,
-  "missing_count": 12,
+  "count": 18,
+  "missing_count": 14,
   "missing_models": [
     "openrouter/hunter-alpha",
     "openrouter/healer-alpha",
@@ -23,6 +23,8 @@
     "x-ai/grok-4.1-fast",
     "x-ai/grok-code-fast-1",
     "z-ai/glm-4.5-air:free",
+    "google/gemini-2.5-flash",
+    "google/gemini-2.5-pro",
     "anthropic/claude-sonnet-4"
   ],
   "models": [
@@ -39,8 +41,8 @@
     {
       "id": "openai/gpt-oss-120b",
       "name": "OpenAI: gpt-oss-120b",
-      "prompt_per_mtok_usd": 0.05,
-      "completion_per_mtok_usd": 0.25,
+      "prompt_per_mtok_usd": 0.03,
+      "completion_per_mtok_usd": 0.187,
       "context_length": 131072,
       "supports_tools": true,
       "supports_response_format": true,
@@ -59,8 +61,8 @@
     {
       "id": "openai/gpt-oss-20b",
       "name": "OpenAI: gpt-oss-20b",
-      "prompt_per_mtok_usd": 0.075,
-      "completion_per_mtok_usd": 0.3,
+      "prompt_per_mtok_usd": 0.17,
+      "completion_per_mtok_usd": 0.36,
       "context_length": 131072,
       "supports_tools": true,
       "supports_response_format": true,
@@ -202,16 +204,6 @@
       "prompt_per_mtok_usd": 0.25,
       "completion_per_mtok_usd": 2.0,
       "context_length": 400000,
-      "supports_tools": true,
-      "supports_response_format": true,
-      "supports_reasoning": true
-    },
-    {
-      "id": "google/gemini-2.5-flash",
-      "name": "Google: Gemini 2.5 Flash",
-      "prompt_per_mtok_usd": 0.3,
-      "completion_per_mtok_usd": 2.5,
-      "context_length": 1048576,
       "supports_tools": true,
       "supports_response_format": true,
       "supports_reasoning": true

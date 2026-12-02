@@ -10,7 +10,7 @@
     "premium": "completion_per_mtok_usd > 5.00"
   },
   "count": 0,
-  "missing_count": 12,
+  "missing_count": 14,
   "missing_models": [
     "openrouter/hunter-alpha",
     "openrouter/healer-alpha",
@@ -23,6 +23,8 @@
     "x-ai/grok-4.1-fast",
     "x-ai/grok-code-fast-1",
     "z-ai/glm-4.5-air:free",
+    "google/gemini-2.5-flash",
+    "google/gemini-2.5-pro",
     "anthropic/claude-sonnet-4"
   ],
   "models": []
