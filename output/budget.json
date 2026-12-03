@@ -9,7 +9,7 @@
     "standard": "2.50 < completion_per_mtok_usd <= 5.00",
     "premium": "completion_per_mtok_usd > 5.00"
   },
-  "count": 18,
+  "count": 19,
   "missing_count": 14,
   "missing_models": [
     "openrouter/hunter-alpha",
@@ -193,7 +193,7 @@
       "name": "Z.ai: GLM 4.7",
       "prompt_per_mtok_usd": 0.4,
       "completion_per_mtok_usd": 1.75,
-      "context_length": 204800,
+      "context_length": 202752,
       "supports_tools": true,
       "supports_response_format": true,
       "supports_reasoning": true
@@ -204,6 +204,16 @@
       "prompt_per_mtok_usd": 0.25,
       "completion_per_mtok_usd": 2.0,
       "context_length": 400000,
+      "supports_tools": true,
+      "supports_response_format": true,
+      "supports_reasoning": true
+    },
+    {
+      "id": "moonshotai/kimi-k2.5",
+      "name": "MoonshotAI: Kimi K2.5",
+      "prompt_per_mtok_usd": 0.5,
+      "completion_per_mtok_usd": 2.5,
+      "context_length": 262144,
       "supports_tools": true,
       "supports_response_format": true,
       "supports_reasoning": true
