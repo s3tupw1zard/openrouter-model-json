@@ -9,7 +9,7 @@
     "standard": "2.50 < completion_per_mtok_usd <= 5.00",
     "premium": "completion_per_mtok_usd > 5.00"
   },
-  "count": 19,
+  "count": 20,
   "missing_count": 14,
   "missing_models": [
     "openrouter/hunter-alpha",
@@ -49,21 +49,21 @@
       "supports_reasoning": true
     },
     {
-      "id": "qwen/qwen3.5-flash-02-23",
-      "name": "Qwen: Qwen3.5-Flash",
-      "prompt_per_mtok_usd": 0.065,
-      "completion_per_mtok_usd": 0.26,
-      "context_length": 1000000,
+      "id": "openai/gpt-oss-120b",
+      "name": "OpenAI: gpt-oss-120b",
+      "prompt_per_mtok_usd": 0.037,
+      "completion_per_mtok_usd": 0.17,
+      "context_length": 131072,
       "supports_tools": true,
       "supports_response_format": true,
       "supports_reasoning": true
     },
     {
-      "id": "openai/gpt-oss-120b",
-      "name": "OpenAI: gpt-oss-120b",
-      "prompt_per_mtok_usd": 0.09,
-      "completion_per_mtok_usd": 0.36,
-      "context_length": 131072,
+      "id": "qwen/qwen3.5-flash-02-23",
+      "name": "Qwen: Qwen3.5-Flash",
+      "prompt_per_mtok_usd": 0.065,
+      "completion_per_mtok_usd": 0.26,
+      "context_length": 1000000,
       "supports_tools": true,
       "supports_response_format": true,
       "supports_reasoning": true
@@ -189,21 +189,31 @@
       "supports_reasoning": false
     },
     {
-      "id": "openai/gpt-5-mini",
-      "name": "OpenAI: GPT-5 Mini",
-      "prompt_per_mtok_usd": 0.25,
-      "completion_per_mtok_usd": 2.0,
-      "context_length": 400000,
+      "id": "z-ai/glm-4.7",
+      "name": "Z.ai: GLM 4.7",
+      "prompt_per_mtok_usd": 0.4,
+      "completion_per_mtok_usd": 1.75,
+      "context_length": 202752,
       "supports_tools": true,
       "supports_response_format": true,
       "supports_reasoning": true
     },
     {
-      "id": "z-ai/glm-4.7",
-      "name": "Z.ai: GLM 4.7",
+      "id": "z-ai/glm-5",
+      "name": "Z.ai: GLM 5",
       "prompt_per_mtok_usd": 0.6,
-      "completion_per_mtok_usd": 2.2,
-      "context_length": 202752,
+      "completion_per_mtok_usd": 1.92,
+      "context_length": 204800,
+      "supports_tools": true,
+      "supports_response_format": true,
+      "supports_reasoning": true
+    },
+    {
+      "id": "openai/gpt-5-mini",
+      "name": "OpenAI: GPT-5 Mini",
+      "prompt_per_mtok_usd": 0.25,
+      "completion_per_mtok_usd": 2.0,
+      "context_length": 400000,
       "supports_tools": true,
       "supports_response_format": true,
       "supports_reasoning": true
