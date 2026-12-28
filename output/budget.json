@@ -9,12 +9,13 @@
     "standard": "2.50 < completion_per_mtok_usd <= 5.00",
     "premium": "completion_per_mtok_usd > 5.00"
   },
-  "count": 19,
-  "missing_count": 14,
+  "count": 18,
+  "missing_count": 15,
   "missing_models": [
     "openrouter/hunter-alpha",
     "openrouter/healer-alpha",
     "nvidia/nemotron-3-super-120b-a12b:free",
+    "google/gemini-3.1-flash-lite-preview",
     "stepfun/step-3.5-flash:free",
     "arcee-ai/trinity-large-preview:free",
     "minimax/minimax-m2.1",
@@ -154,16 +155,6 @@
       "prompt_per_mtok_usd": 0.3,
       "completion_per_mtok_usd": 1.2,
       "context_length": 65536,
-      "supports_tools": true,
-      "supports_response_format": true,
-      "supports_reasoning": true
-    },
-    {
-      "id": "google/gemini-3.1-flash-lite-preview",
-      "name": "Google: Gemini 3.1 Flash Lite Preview",
-      "prompt_per_mtok_usd": 0.25,
-      "completion_per_mtok_usd": 1.5,
-      "context_length": 1048576,
       "supports_tools": true,
       "supports_response_format": true,
       "supports_reasoning": true

@@ -10,11 +10,12 @@
     "premium": "completion_per_mtok_usd > 5.00"
   },
   "count": 4,
-  "missing_count": 14,
+  "missing_count": 15,
   "missing_models": [
     "openrouter/hunter-alpha",
     "openrouter/healer-alpha",
     "nvidia/nemotron-3-super-120b-a12b:free",
+    "google/gemini-3.1-flash-lite-preview",
     "stepfun/step-3.5-flash:free",
     "arcee-ai/trinity-large-preview:free",
     "minimax/minimax-m2.1",
